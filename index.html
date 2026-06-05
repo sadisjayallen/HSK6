@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HSK 6 Vocabulary Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>HSK 6 Vocabulary Quiz</h1>
+
+<div class="topbar">
+  <label>
+    Quiz:
+    <select id="quizSelect"></select>
+  </label>
+
+  <label>
+    Mode:
+    <select id="modeSelect">
+      <option value="zh-en">Chinese to English</option>
+      <option value="en-zh">English to Chinese</option>
+      <option value="py-zh">Pinyin to Chinese</option>
+      <option value="py-en">Pinyin to English</option>
+    </select>
+  </label>
+
+  <button id="newQuizBtn">Restart Quiz</button>
+</div>
+
+      <button id="newQuizBtn">New Quiz</button>
+    </div>
+
+    <section class="scoreboard">
+      <span id="progress">Question 1 / 20</span>
+      <span id="score">Score: 0</span>
+    </section>
+
+    <section class="question-card">
+      <div id="promptLabel" class="prompt-label">Choose the correct meaning:</div>
+      <div id="question" class="question">Loading...</div>
+    </section>
+
+    <section id="choices" class="choices"></section>
+
+    <p id="feedback" class="feedback"></p>
+
+    <button id="nextBtn" class="next hidden">Next Question</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

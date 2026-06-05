@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  padding: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+  color: #222;
+}
+
+.app {
+  max-width: 760px;
+  margin: auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+select,
+button {
+  font-size: 1rem;
+  padding: 0.55rem 0.75rem;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: white;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.question-card {
+  text-align: center;
+  border: 1px solid #ddd;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  background: #fafafa;
+}
+
+.prompt-label {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.question {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.choices {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.choice {
+  background: #f0f0f0;
+  color: #222;
+  border: 1px solid #ccc;
+  text-align: left;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.choice:hover {
+  background: #e4e4e4;
+}
+
+.choice.correct {
+  background: #c9f2d0;
+  border-color: #3a9f4b;
+}
+
+.choice.wrong {
+  background: #f8cccc;
+  border-color: #c43d3d;
+}
+
+.feedback {
+  text-align: center;
+  min-height: 1.5rem;
+  font-weight: bold;
+}
+
+.next {
+  display: block;
+  margin: 1rem auto 0;
+}
+
+.hidden {
+  display: none;
+}
